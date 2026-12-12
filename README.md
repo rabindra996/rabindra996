@@ -1,5 +1,5 @@
 
-<h1 align="center">⚡ RABINDRA KUMAR MANNA</h1>
+<h1 align="center"> RABINDRA KUMAR MANNA</h1>
 
 <h2 align="center">FULL STACK DEVELOPER | AI/ML ENTHUSIAST</h2>
 
