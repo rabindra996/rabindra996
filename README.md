@@ -44,7 +44,7 @@ I love building real-world applications, exploring new technologies and solving 
 
 ---
 
-# 🚀 FEATURED PROJECTS
+#  FEATURED PROJECTS
 
 <table>
 <tr>
