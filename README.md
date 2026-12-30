@@ -1,7 +1,7 @@
 
 <!-- ================= ANIMATED HEADER ================= -->
 
-<h1 align="center">👋 Hi, I'm Rabindra Kumar Manna</h1>
+<h1 align="center"> Hi, I'm RABINDRA KUMAR MANNA</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=800&color=00D9FF&center=true&vCenter=true&width=850&lines=Java+Developer+%E2%98%95;Full+Stack+Developer+%F0%9F%92%BB;Python+Developer+%F0%9F%90%8D;AI%2FML+Enthusiast+%F0%9F%A4%96;Software+Developer+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
@@ -96,7 +96,7 @@ I enjoy creating real-world applications and learning new technologies.
 
 <!-- ================= PROJECTS ================= -->
 
-# 🚀 FEATURED PROJECTS
+#  FEATURED PROJECTS
 
 <table>
 <tr>
