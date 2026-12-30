@@ -28,7 +28,7 @@
 <tr>
 <td width="60%" valign="top">
 
-### HELLO, I'M RABINDRA 👋
+### HELLO, I'M RABINDRA 
 
 I'm a B.Tech Computer Science Engineering student at GIET University, Gunupur.
 
@@ -110,7 +110,7 @@ Attendance management web application.
 </td>
 <td width="50%" valign="top">
 
-### 🤖 FUSION AI
+###  FUSION AI
 
 AI chatbot using Flask and SQLite.
 
@@ -135,7 +135,7 @@ Tourism application with packages, bookings, payments and inquiries.
 </td>
 <td width="50%" valign="top">
 
-### 🎯 TCS RECALL ARENA
+### TCS RECALL ARENA
 
 TCS passage recall practice system.
 
