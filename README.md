@@ -84,7 +84,7 @@ I enjoy creating real-world applications and learning new technologies.
 
 <p align="center">
   <a href="https://rabindra996.github.io/">
-    <img src="https://img.shields.io/badge/🚀_EXPLORE_MY_PORTFOLIO-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/_EXPLORE_MY_PORTFOLIO-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
@@ -138,7 +138,7 @@ Tourism management application with packages, bookings, payments and inquiries.
 </td>
 <td width="50%" valign="top">
 
-### 🎯 TCS RECALL ARENA
+###  TCS RECALL ARENA
 
 TCS passage recall practice system.
 
