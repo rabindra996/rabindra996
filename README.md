@@ -1,26 +1,26 @@
 
-<!-- ================= ANIMATED HEADER ================= -->
+<!-- ================================================= -->
+<!-- RABINDRA KUMAR MANNA - GITHUB PROFILE README     -->
+<!-- ================================================= -->
 
-<h1 align="center"> Hi, I'm RABINDRA KUMAR MANNA</h1>
+<h1 align="center"> Hi, I'm Rabindra Kumar Manna</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=800&color=00D9FF&center=true&vCenter=true&width=850&lines=Java+Developer+%E2%98%95;Full+Stack+Developer+%F0%9F%92%BB;Python+Developer+%F0%9F%90%8D;AI%2FML+Enthusiast+%F0%9F%A4%96;Software+Developer+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=800&color=00D9FF&center=true&vCenter=true&width=850&lines=Java+Developer+%E2%98%95;Full+Stack+Developer+%F0%9F%92%BB;Python+Developer+%F0%9F%90%8D;AI%2FML+Enthusiast+%F0%9F%A4%96;Software+Developer+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Animated Typing"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0072FF,100:6A00F4&height=200&section=header&text=JAVA%20%7C%20FULL%20STACK%20%7C%20AI%2FML&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Animated Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0072FF,100:6A00F4&height=180&section=header&animation=fadeIn" width="100%" alt="Animated Header"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ROLE-JAVA%20DEVELOPER-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ROLE-FULL%20STACK-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/INTEREST-AI%2FML-purple?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/STATUS-LEARNING-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/JAVA-DEVELOPER-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Developer"/>
+  <img src="https://img.shields.io/badge/FULL_STACK-DEVELOPER-blue?style=for-the-badge&logo=visualstudiocode" alt="Full Stack Developer"/>
+  <img src="https://img.shields.io/badge/PYTHON-DEVELOPER-yellow?style=for-the-badge&logo=python" alt="Python Developer"/>
+  <img src="https://img.shields.io/badge/AI%2FML-ENTHUSIAST-purple?style=for-the-badge" alt="AI ML"/>
 </p>
 
 ---
-
-<!-- ================= ABOUT ME ================= -->
 
 # 👨‍💻 ABOUT ME
 
@@ -34,7 +34,7 @@ I'm a B.Tech Computer Science Engineering student at GIET University, Gunupur.
 
 I am passionate about software development, Java programming, full-stack development and Artificial Intelligence.
 
-I enjoy creating real-world applications and learning new technologies.
+I enjoy building real-world applications, exploring new technologies and solving programming challenges.
 
 ### 🎯 MY FOCUS AREAS
 
@@ -44,12 +44,13 @@ I enjoy creating real-world applications and learning new technologies.
 - 🤖 Artificial Intelligence & Machine Learning
 - 📱 Android App Development
 - 🗄️ Database Management
-- 💡 Problem Solving & DSA
+- 💡 Data Structures & Algorithms
+-  Real-World Software Projects
 
 ### 🌱 CURRENTLY LEARNING
 
 - Advanced Java
-- Data Structures & Algorithms
+- DSA and Problem Solving
 - Machine Learning
 - Backend Development
 - Software Engineering
@@ -58,18 +59,18 @@ I enjoy creating real-world applications and learning new technologies.
 
 <td width="40%" align="center" valign="middle">
 
-<img src="https://github.com/rabindra996.png" width="220" alt="Rabindra GitHub Avatar"/>
+<img src="https://github.com/rabindra996.png" width="220" alt="Rabindra Profile Picture"/>
 
-### RABINDRA KUMAR MANNA
+<h3>RABINDRA KUMAR MANNA</h3>
 
-**Java Developer | Full Stack Developer**
+<p>Java Developer | Full Stack Developer</p>
 
 <a href="https://github.com/rabindra996">
-  <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Visit_Profile-black?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://rabindra996.github.io/">
-  <img src="https://img.shields.io/badge/My-Portfolio-00BFFF?style=for-the-badge&logo=googlechrome"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-00BFFF?style=for-the-badge&logo=googlechrome"/>
 </a>
 
 </td>
@@ -78,9 +79,7 @@ I enjoy creating real-world applications and learning new technologies.
 
 ---
 
-<!-- ================= PORTFOLIO ================= -->
-
-# 🌐 MY PERSONAL PORTFOLIO
+# 🌐 MY PORTFOLIO
 
 <p align="center">
   <a href="https://rabindra996.github.io/">
@@ -89,12 +88,10 @@ I enjoy creating real-world applications and learning new technologies.
 </p>
 
 <p align="center">
-  <b>Explore my skills, projects, experience and developer journey.</b>
+  Explore my skills, projects, technologies and developer journey.
 </p>
 
 ---
-
-<!-- ================= PROJECTS ================= -->
 
 #  FEATURED PROJECTS
 
@@ -106,9 +103,9 @@ I enjoy creating real-world applications and learning new technologies.
 
 Attendance management web application.
 
-**Focus:** Web Development
+**Technology:** Web Development
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996/attendance-calculator">VIEW PROJECT →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -117,9 +114,9 @@ Attendance management web application.
 
 AI chatbot using Flask and SQLite.
 
-**Focus:** Python | Flask | SQLite
+**Technology:** Python | Flask | SQLite
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996/Fusion-AI">VIEW PROJECT →</a>
 
 </td>
 </tr>
@@ -129,22 +126,22 @@ AI chatbot using Flask and SQLite.
 
 ### 🌍 TOURISM MANAGEMENT SYSTEM
 
-Tourism management application with packages, bookings, payments and inquiries.
+Tourism application with packages, bookings, payments and inquiries.
 
-**Focus:** Python | Database
+**Technology:** Python | Database
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996/tourism-management-system">VIEW PROJECT →</a>
 
 </td>
 <td width="50%" valign="top">
 
-###  TCS RECALL ARENA
+### 🎯 TCS RECALL ARENA
 
 TCS passage recall practice system.
 
-**Focus:** Web Development
+**Technology:** Web Development
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996/tcs-recall-arena">VIEW PROJECT →</a>
 
 </td>
 </tr>
@@ -154,11 +151,11 @@ TCS passage recall practice system.
 
 ### 🗳️ ONLINE VOTING SYSTEM
 
-Digital voting application.
+Online voting application.
 
-**Focus:** Software Development
+**Technology:** Software Development
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996?tab=repositories">VIEW REPOSITORIES →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -167,9 +164,9 @@ Digital voting application.
 
 Face and gait recognition-based biometric system.
 
-**Focus:** Python | AI | Machine Learning
+**Technology:** Python | AI | Machine Learning
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996?tab=repositories">VIEW REPOSITORIES →</a>
 
 </td>
 </tr>
@@ -181,20 +178,20 @@ Face and gait recognition-based biometric system.
 
 Android application developed using Kotlin.
 
-**Focus:** Kotlin | Android Studio
+**Technology:** Kotlin | Android Studio
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996?tab=repositories">VIEW REPOSITORIES →</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 💰 CASH MONKEY
 
-Android application project developed using Kotlin.
+Android application developed using Kotlin.
 
-**Focus:** Kotlin | Android Development
+**Technology:** Kotlin | Android Development
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996?tab=repositories">VIEW REPOSITORIES →</a>
 
 </td>
 </tr>
@@ -206,86 +203,78 @@ Android application project developed using Kotlin.
 
 IoT-based smart irrigation project.
 
-**Focus:** IoT | Automation
+**Technology:** IoT | Automation
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECT →</a>
+<a href="https://github.com/rabindra996?tab=repositories">VIEW REPOSITORIES →</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 💳 CREDIT CARD FRAUD DETECTION
 
-Intelligent fraud detection and transaction monitoring project.
+Intelligent fraud detection and transaction monitoring system.
 
-**Focus:** Python | ML | Deep Learning
+**Technology:** Python | ML | Deep Learning
 
-<a href="https://github.com/rabindra996?tab=repositories">VIEW PROJECTS →</a>
+<a href="https://github.com/rabindra996?tab=repositories">VIEW REPOSITORIES →</a>
 
 </td>
 </tr>
-
 </table>
 
 ---
 
-<!-- ================= TECH STACK ================= -->
-
 # 🛠️ TECH STACK & TECHNOLOGIES
 
-### 💻 Programming Languages
+### ☕ Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark" alt="Programming Languages"/>
 </p>
 
 ### 🌐 Web Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,flask&theme=dark" alt="Web Development"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,flask&theme=dark" alt="Web Development"/>
 </p>
 
-### 🗄️ Database & Tools
+### 🗄️ Database & Developer Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=dark" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=dark" alt="Database and Tools"/>
 </p>
 
-### 🤖 AI / ML & Development
+### 🤖 AI / ML & Android Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,kotlin,androidstudio&theme=dark" alt="AI and Development"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,kotlin,androidstudio&theme=dark" alt="AI ML and Android"/>
 </p>
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
-
 # 📊 GITHUB ANALYTICS
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/rabindra996?style=for-the-badge&logo=github&label=Followers&color=00BFFF" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/rabindra996?style=for-the-badge&logo=github&label=Stars&color=purple" alt="Stars"/>
+  <img src="https://img.shields.io/github/followers/rabindra996?style=for-the-badge&logo=github&label=Followers&color=00BFFF" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/rabindra996?style=for-the-badge&logo=github&label=Stars&color=purple" alt="GitHub Stars"/>
+  <img src="https://img.shields.io/github/repo-size/rabindra996/rabindra996?style=for-the-badge&label=Profile%20Repo%20Size" alt="Repository Size"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/rabindra996?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-0078D7?style=for-the-badge&logo=github" alt="Repositories"/>
+    <img src="https://img.shields.io/badge/Explore-My_Repositories-0078D7?style=for-the-badge&logo=github" alt="Repositories"/>
   </a>
 </p>
 
 ---
 
-<!-- ================= CONTRIBUTION ================= -->
-
-# 🐍 MY CONTRIBUTION JOURNEY
+# 🐍 MY GITHUB CONTRIBUTION JOURNEY
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/rabindra996/rabindra996/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
 </p>
 
 ---
-
-<!-- ================= CONNECT ================= -->
 
 # 🌐 CONNECT WITH ME
 
@@ -307,18 +296,18 @@ Intelligent fraud detection and transaction monitoring project.
 
 ---
 
-<!-- ================= FOOTER ================= -->
-
-<h2 align="center">⚡ CODE • CREATE • INNOVATE ⚡</h2>
+# ⚡ DEVELOPER MOTIVATION
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Keep+Growing+%E2%9C%A8" alt="Footer Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Keep+Innovating+%E2%9C%A8;Never+Stop+Growing+%F0%9F%94%A5" alt="Developer Motivation"/>
 </p>
+
+<h2 align="center">CODE • CREATE • INNOVATE</h2>
 
 <p align="center">
   <b>THANK YOU FOR VISITING MY PROFILE ❤️</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:6A00F4&height=120&section=footer" width="100%" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:6A00F4&height=120&section=footer&animation=fadeIn" width="100%" alt="Animated Footer"/>
 </p>
