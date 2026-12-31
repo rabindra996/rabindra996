@@ -1,0 +1,1 @@
+Replace assets/profile-photo-placeholder.svg with your own profile image named profile-photo.png, then add it to README if desired. The supplied ZIP did not contain a personal portrait photo.
