@@ -51,7 +51,7 @@ Completed a structured virtual internship covering HTML, CSS, Bootstrap, JavaScr
 
 Learned design fundamentals, creative layouts and digital graphics tools, and practised creating visual content.
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### Online Voting System
 **Tech:** HTML, CSS, JavaScript, Python, MySQL
